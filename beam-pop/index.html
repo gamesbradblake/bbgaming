@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beam Pop: Offline Logic Puzzle, a chain reaction game</title>
+<meta name="description" content="Beam Pop is a chain reaction logic puzzle you can play offline. One tap fires a beam and sets off the board. 150 levels, a daily puzzle and no timers or lives.">
+<link rel="canonical" href="https://bbgaming.co.uk/beam-pop/">
+<link rel="icon" href="/img/beampop-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BB Gaming">
+<meta property="og:url" content="https://bbgaming.co.uk/beam-pop/">
+<meta property="og:title" content="Beam Pop: Offline Logic Puzzle">
+<meta property="og:description" content="Beam Pop is a chain reaction logic puzzle you can play offline. One tap fires a beam and sets off the board. 150 levels, a daily puzzle and no timers or lives.">
+<meta property="og:image" content="https://i.ytimg.com/vi/eIHAXJede2g/maxresdefault.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "name": "Beam Pop: Offline Logic Puzzle", "url": "https://bbgaming.co.uk/beam-pop/", "description": "Beam Pop is a chain reaction logic puzzle you can play offline. One tap fires a beam and sets off the board. 150 levels, a daily puzzle and no timers or lives.", "image": "https://i.ytimg.com/vi/eIHAXJede2g/maxresdefault.jpg", "screenshot": ["https://bbgaming.co.uk/img/shot-1.jpg", "https://bbgaming.co.uk/img/shot-2.jpg", "https://bbgaming.co.uk/img/shot-3.jpg"], "genre": ["Puzzle", "Logic puzzle"], "gamePlatform": ["Android", "iOS"], "applicationCategory": "GameApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "inLanguage": "en", "publisher": {"@type": "Organization", "name": "BB Gaming Ltd", "url": "https://bbgaming.co.uk/"}, "operatingSystem": "Android, iOS", "installUrl": "https://play.google.com/store/apps/details?id=com.bradblake.beampop"}, {"@context": "https://schema.org", "@type": "VideoObject", "name": "Beam Pop: Offline Logic Puzzle official trailer", "description": "Beam Pop is a chain reaction logic puzzle you can play offline. One tap fires a beam and sets off the board. 150 levels, a daily puzzle and no timers or lives.", "thumbnailUrl": ["https://i.ytimg.com/vi/eIHAXJede2g/maxresdefault.jpg", "https://i.ytimg.com/vi/eIHAXJede2g/hqdefault.jpg"], "uploadDate": "2026-12-27T22:20:00+00:00", "duration": "PT16S", "embedUrl": "https://www.youtube.com/embed/eIHAXJede2g"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "BB Gaming", "item": "https://bbgaming.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Beam Pop", "item": "https://bbgaming.co.uk/beam-pop/"}]}]</script>
+<style>
+@font-face{font-family:'Bagel Fat One';src:url(/fonts/bagel-fat-one-latin-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Figtree';font-weight:500;src:url(/fonts/figtree-latin-500-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Figtree';font-weight:700;src:url(/fonts/figtree-latin-700-normal.woff2) format('woff2');font-display:swap}
+:root{--bg:#0D2A2F;--panel:#123A40;--ink:#F7ECDA;--muted:#B9C9C4;--gold:#FFC845;--pink:#FF6FA8;--line:#ffffff1f}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.6 'Figtree',system-ui,sans-serif}
+a{color:var(--gold)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font-family:'Bagel Fat One',system-ui;font-size:26px;letter-spacing:.5px;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--gold)}
+nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-weight:700;font-size:15px}
+nav a:hover{color:var(--ink)}
+.hero{padding:64px 0 56px}
+.hero h1{font-family:'Bagel Fat One',system-ui;font-weight:400;font-size:clamp(40px,7vw,72px);line-height:1.04;margin:0 0 18px;max-width:14ch}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{color:var(--muted);font-size:19px;max-width:42ch;margin:0}
+.game{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:28px;padding:36px;margin-bottom:64px}
+.game-head{display:flex;gap:18px;align-items:center;margin-bottom:16px}
+.game-head img{width:84px;height:84px;border-radius:20px}
+.game h2{font-family:'Bagel Fat One',system-ui;font-weight:400;font-size:34px;margin:0;line-height:1.1}
+.tag{display:inline-block;white-space:nowrap;font-size:13px;font-weight:700;color:var(--bg);background:var(--gold);border-radius:99px;padding:3px 12px;margin-top:6px}
+.game p{color:var(--muted);margin:0 0 18px}
+.game ul{margin:0 0 22px;padding-left:20px;color:var(--ink)}
+.links a{margin-right:18px;font-weight:700}
+.store{display:inline-block;background:var(--gold);color:var(--bg)!important;text-decoration:none;border-radius:12px;padding:10px 18px;margin:0 8px 18px 0}
+.shots{display:flex;gap:14px;justify-content:center}
+.shots img{width:31%;max-width:170px;border-radius:18px;border:1px solid var(--line)}
+.shots img:nth-child(2){transform:translateY(-18px)}
+.shots.wide{flex-direction:column;align-items:center;gap:14px}
+.shots.wide img{width:100%;max-width:440px}
+.shots.wide img:nth-child(2){transform:translateX(22px)}
+.roblox{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center;background:linear-gradient(160deg,#1C4F7A,#123A40 70%);border:1px solid var(--line);border-radius:28px;padding:36px;margin-bottom:64px}
+.roblox h2{font-family:'Bagel Fat One',system-ui;font-weight:400;font-size:34px;margin:10px 0 12px;line-height:1.1}
+.roblox p{color:var(--muted);margin:0 0 18px}
+.roblox ul{margin:0 0 22px;padding-left:20px}
+.rb-art svg{width:100%;max-width:300px;display:block;margin:0 auto;filter:drop-shadow(0 18px 30px #0006)}
+.rb-tag{background:#9ED8FF}
+.rb-btn{background:#9ED8FF}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding-bottom:64px}
+.about h3{font-size:22px;margin:0 0 8px}
+.about p{color:var(--muted);margin:0}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:14px}
+footer p{margin:4px 0}
+@media (max-width:760px){
+ .game{grid-template-columns:1fr;padding:24px}
+ .about{grid-template-columns:1fr;gap:28px}
+ .roblox{grid-template-columns:1fr;padding:24px}
+ .rb-art svg{max-width:180px}
+ .shots.wide img:nth-child(2){transform:none}
+ nav a{margin-left:14px}
+ .tag{font-size:12px;padding:2px 10px}
+ .game h2{font-size:30px}
+ .hero{padding:36px 0 40px}
+}
+
+.mw h1{font-family:'Bagel Fat One',system-ui;font-weight:400;font-size:clamp(36px,6vw,60px);line-height:1.06;margin:0 0 14px;max-width:16ch}
+.mw h2{font-family:'Bagel Fat One',system-ui;font-weight:400;font-size:30px;line-height:1.15;margin:56px 0 12px}
+.mw p{color:var(--muted);max-width:64ch;margin:0 0 16px}
+.mw .lead{font-size:19px}
+.mw .store{font-weight:700;margin:8px 0 0}
+.film{aspect-ratio:16/9;width:100%;border:0;border-radius:22px;display:block;margin:28px 0 0;background:#000}
+.row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.row img{width:100%;height:auto;border-radius:18px;display:block}
+.sites{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 28px;padding:0;margin:20px 0 0;list-style:none}
+.sites li{border-top:1px solid var(--line);padding:12px 0;color:var(--muted);font-size:15px}
+.sites b{display:block;color:var(--ink);font-size:17px}
+.mw dt{font-weight:700;margin-top:18px} .mw dd{margin:4px 0 0;color:var(--muted);max-width:64ch}
+.mw{padding-bottom:64px}
+.row.two{grid-template-columns:repeat(2,1fr)}
+.more{display:flex;flex-wrap:wrap;gap:10px 22px;font-weight:700;margin-top:14px}
+@media (max-width:760px){.sites{grid-template-columns:1fr}.row{gap:8px}.row img{border-radius:10px}.mw h2{font-size:26px;margin-top:44px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <a class="logo" href="/">BB <span>Gaming</span></a>
+ <nav><a href="/#games">Games</a><a href="/#roblox">Roblox</a><a href="/#contact">Contact</a></nav>
+</header>
+<main class="mw">
+ <div class="game-head"><img src="/img/beampop-icon.png" alt="Beam Pop app icon" width="84" height="84"><span class="tag">Free on iPhone and Android</span></div>
+ <h1>Beam Pop: Offline Logic Puzzle</h1>
+ <p class="lead">One tap. One beam. A whole board of pops. Find the right blob, tap it and watch the chain reaction go.</p>
+ <a class="store" href="https://play.google.com/store/apps/details?id=com.bradblake.beampop">Get it on Google Play</a> <a class="store" href="https://apps.apple.com/app/id6823288982">Download on the App Store</a>
+ <iframe class="film" id="trailer" src="https://www.youtube-nocookie.com/embed/eIHAXJede2g" title="Beam Pop trailer" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+ <h2>How it plays</h2>
+ <p>Tap a blob and it fires a beam along its arrow. The first blob the beam hits pops and fires along its own arrow, and so on. Popped blobs leave gaps that later beams fly through, so the order matters.</p><p>Every level has a par. Clear the board in that many taps for three stars. You always get one spare tap, and retries are free.</p>
+ <div class="row"><img src="/img/shot-1.jpg" alt="A chain reaction in Beam Pop" width="540" height="960" loading="lazy"><img src="/img/shot-2.jpg" alt="The daily puzzle solved in Beam Pop" width="540" height="960" loading="lazy"><img src="/img/shot-3.jpg" alt="A level cleared with three stars in Beam Pop" width="540" height="960" loading="lazy"></div>
+
+ <h2>Something new every five levels</h2>
+ <ul class="sites"><li><b>Walls</b>Stop beams dead</li><li><b>Bursts</b>Fire in all four directions</li><li><b>Mirrors</b>Bend beams round corners</li><li><b>Shields</b>Take two hits to pop</li><li><b>Portals</b>Send beams across the board</li><li><b>Duds</b>Pop, but end the chain</li></ul>
+
+ <h2>A new puzzle every day</h2>
+ <p>Everyone gets the same daily board. You can also send a friend any level as a challenge and see who clears it in fewer taps. <a href="https://gamesbradblake.github.io/beampop/">Try the daily challenge in your browser</a>.</p>
+
+ <h2>Questions</h2>
+ <dl><dt>Is Beam Pop free?</dt><dd>Yes. It is free to play, with optional purchases.</dd><dt>Can I play offline?</dt><dd>Yes. It needs no wifi.</dd><dt>Are there timers or lives?</dt><dd>No. Take as long as you like.</dd><dt>Are there adverts?</dt><dd>Yes, between levels, and a one-off purchase removes them. Others are optional.</dd><dt>How many levels are there?</dt><dd>150 across 10 worlds, plus the daily puzzle. Every one has been checked to make sure it can be solved.</dd></dl>
+ <p style="margin-top:32px">Contact: <a href="mailto:hello@bbgaming.co.uk?subject=Beam%20Pop">hello@bbgaming.co.uk</a>. <a href="https://gamesbradblake.github.io/privacy/beam-pop/">Privacy</a>. <a href="https://gamesbradblake.github.io/privacy/beam-pop/support/">Support</a>.</p>
+
+ <h2>More games from us</h2>
+ <div class="more"><a href="/modrageous/">Modrageous</a> <a href="/marsworks/">Marsworks</a> <a href="/snug-life/">Snug Life</a> <a href="/stormkeep/">Stormkeep</a> <a href="/moorhold/">Moorhold</a> <a href="/getaway-inc/">Getaway Inc</a> <a href="/hammerfort/">Hammerfort</a> <a href="/1-snowball-size-every-second/">+1 Snowball Size Every Second</a></div>
+</main>
+</div>
+<footer>
+ <div class="wrap">
+  <p>© <span id="y">2026</span> BB Gaming Ltd. Registered in England and Wales, company number 17541184.</p>
+  <p>Registered office: 5th Floor, 167-169 Great Portland Street, London, W1W 5PF, United Kingdom</p>
+ </div>
+</footer>
+</body>
+</html>
