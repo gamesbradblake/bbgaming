@@ -13,7 +13,7 @@
 <meta property="og:description" content="Marsworks is a 3D idle tycoon game for Android. Build a Mars colony, launch rockets, buy over 140 upgrades and terraform the red planet. Plays offline.">
 <meta property="og:image" content="https://bbgaming.co.uk/img/marsworks-feature.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "name": "Marsworks: Idle Mars Tycoon", "url": "https://bbgaming.co.uk/marsworks/", "description": "Marsworks is a 3D idle tycoon game for Android. Build a Mars colony, launch rockets, buy over 140 upgrades and terraform the red planet. Plays offline.", "image": "https://bbgaming.co.uk/img/marsworks-feature.jpg", "screenshot": ["https://bbgaming.co.uk/img/marsworks-1.jpg", "https://bbgaming.co.uk/img/marsworks-2.jpg", "https://bbgaming.co.uk/img/marsworks-3.jpg", "https://bbgaming.co.uk/img/marsworks-4.jpg", "https://bbgaming.co.uk/img/marsworks-5.jpg", "https://bbgaming.co.uk/img/marsworks-8.jpg"], "genre": ["Idle game", "Tycoon", "Simulation"], "gamePlatform": "Android", "operatingSystem": "Android", "applicationCategory": "GameApplication", "playMode": "SinglePlayer", "installUrl": "https://play.google.com/store/apps/details?id=uk.co.bbgaming.marscolony", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "inLanguage": "en", "publisher": {"@type": "Organization", "name": "BB Gaming Ltd", "url": "https://bbgaming.co.uk/"}}, {"@context": "https://schema.org", "@type": "VideoObject", "name": "Marsworks: Idle Mars Tycoon official trailer", "description": "Marsworks is a 3D idle tycoon game for Android. Build a Mars colony, launch rockets, buy over 140 upgrades and terraform the red planet. Plays offline.", "thumbnailUrl": "https://i.ytimg.com/vi/qvUES-pvlbk/hqdefault.jpg", "uploadDate": "2026-12-27", "duration": "PT28S", "embedUrl": "https://www.youtube.com/embed/qvUES-pvlbk"}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "name": "Marsworks: Idle Mars Tycoon", "url": "https://bbgaming.co.uk/marsworks/", "description": "Marsworks is a 3D idle tycoon game for Android. Build a Mars colony, launch rockets, buy over 140 upgrades and terraform the red planet. Plays offline.", "image": "https://bbgaming.co.uk/img/marsworks-feature.jpg", "screenshot": ["https://bbgaming.co.uk/img/marsworks-1.jpg", "https://bbgaming.co.uk/img/marsworks-2.jpg", "https://bbgaming.co.uk/img/marsworks-3.jpg", "https://bbgaming.co.uk/img/marsworks-4.jpg", "https://bbgaming.co.uk/img/marsworks-5.jpg", "https://bbgaming.co.uk/img/marsworks-8.jpg"], "genre": ["Idle game", "Tycoon", "Simulation"], "gamePlatform": "Android", "operatingSystem": "Android", "applicationCategory": "GameApplication", "playMode": "SinglePlayer", "installUrl": "https://play.google.com/store/apps/details?id=uk.co.bbgaming.marscolony", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "inLanguage": "en", "publisher": {"@type": "Organization", "name": "BB Gaming Ltd", "url": "https://bbgaming.co.uk/"}}, {"@context": "https://schema.org", "@type": "VideoObject", "name": "Marsworks: Idle Mars Tycoon official trailer", "description": "Marsworks is a 3D idle tycoon game for Android. Build a Mars colony, launch rockets, buy over 140 upgrades and terraform the red planet. Plays offline.", "thumbnailUrl": "https://i.ytimg.com/vi/qvUES-pvlbk/hqdefault.jpg", "uploadDate": "2026-12-27T12:00:00+00:00", "duration": "PT29S", "embedUrl": "https://www.youtube.com/embed/qvUES-pvlbk"}]</script>
 <style>
 @font-face{font-family:'Bagel Fat One';src:url(/fonts/bagel-fat-one-latin-400-normal.woff2) format('woff2');font-display:swap}
 @font-face{font-family:'Figtree';font-weight:500;src:url(/fonts/figtree-latin-500-normal.woff2) format('woff2');font-display:swap}
@@ -85,6 +85,8 @@ footer p{margin:4px 0}
 .sites b{display:block;color:var(--ink);font-size:17px}
 .mw dt{font-weight:700;margin-top:18px} .mw dd{margin:4px 0 0;color:var(--muted);max-width:64ch}
 .mw{padding-bottom:64px}
+.row.two{grid-template-columns:repeat(2,1fr)}
+.more{display:flex;flex-wrap:wrap;gap:10px 22px;font-weight:700;margin-top:14px}
 @media (max-width:760px){.sites{grid-template-columns:1fr}.row{gap:8px}.row img{border-radius:10px}.mw h2{font-size:26px;margin-top:44px}}
 </style>
 </head>
@@ -99,7 +101,7 @@ footer p{margin:4px 0}
  <h1>Marsworks: Idle Mars Tycoon</h1>
  <p class="lead">Start with one ice drill in the dust. Finish with rivers, forests and blue skies. Marsworks is a 3D idle tycoon game about building a colony on Mars, made by BB Gaming in the UK.</p>
  <a class="store" href="https://play.google.com/store/apps/details?id=uk.co.bbgaming.marscolony">Get it on Google Play</a>
- <iframe class="film" src="https://www.youtube-nocookie.com/embed/qvUES-pvlbk" title="Marsworks trailer" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+ <iframe class="film" id="trailer" src="https://www.youtube-nocookie.com/embed/qvUES-pvlbk" title="Marsworks trailer" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
 
  <h2>Build a colony that keeps working</h2>
  <p>Each site digs, grows or makes something Earth will pay for. Rovers carry it to the spaceport, and rockets take it home. If any one of those falls behind, the whole colony slows down, and the game always shows you which one it is. You decide whether to raise a site, add rovers or make the port bigger.</p>
@@ -117,6 +119,9 @@ footer p{margin:4px 0}
  <h2>Questions</h2>
  <dl><dt>Is Marsworks free?</dt><dd>Yes. It is free to play, with optional purchases. There are no random boxes, so you always see what you get before you buy.</dd><dt>Can I play offline?</dt><dd>Yes. The colony runs without an internet connection. You only need one for reward videos and purchases.</dd><dt>Does it earn while I am away?</dt><dd>Yes. Your crew keeps working when the game is closed, and the cargo money is waiting when you come back.</dd><dt>Are there adverts?</dt><dd>Only if you choose them. A video is always optional and always gives a reward.</dd><dt>Which phones does it run on?</dt><dd>Marsworks is made for Android phones. The graphics can be turned down in the settings on older devices.</dd></dl>
  <p style="margin-top:32px">Contact: <a href="mailto:hello@bbgaming.co.uk?subject=Marsworks">hello@bbgaming.co.uk</a>. <a href="https://gamesbradblake.github.io/privacy/marsworks/">Privacy</a>, <a href="https://gamesbradblake.github.io/privacy/marsworks/terms.html">terms</a>.</p>
+
+ <h2>More games from us</h2>
+ <div class="more"><a href="/modrageous/">Modrageous</a> <a href="/snug-life/">Snug Life</a> <a href="/stormkeep/">Stormkeep</a> <a href="/moorhold/">Moorhold</a> <a href="/getaway-inc/">Getaway Inc</a> <a href="/hammerfort/">Hammerfort</a> <a href="/beam-pop/">Beam Pop</a> <a href="/1-snowball-size-every-second/">+1 Snowball Size Every Second</a></div>
 </main>
 </div>
 <footer>
