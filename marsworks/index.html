@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marsworks: Idle Mars Tycoon, a 3D colony game for Android</title>
+<meta name="description" content="Marsworks is a 3D idle tycoon game for Android. Build a Mars colony, launch rockets, buy over 140 upgrades and terraform the red planet. Plays offline.">
+<link rel="canonical" href="https://bbgaming.co.uk/marsworks/">
+<link rel="icon" href="/img/marsworks-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bbgaming.co.uk/marsworks/">
+<meta property="og:title" content="Marsworks: Idle Mars Tycoon">
+<meta property="og:description" content="Marsworks is a 3D idle tycoon game for Android. Build a Mars colony, launch rockets, buy over 140 upgrades and terraform the red planet. Plays offline.">
+<meta property="og:image" content="https://bbgaming.co.uk/img/marsworks-feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "name": "Marsworks: Idle Mars Tycoon", "url": "https://bbgaming.co.uk/marsworks/", "description": "Marsworks is a 3D idle tycoon game for Android. Build a Mars colony, launch rockets, buy over 140 upgrades and terraform the red planet. Plays offline.", "image": "https://bbgaming.co.uk/img/marsworks-feature.jpg", "screenshot": ["https://bbgaming.co.uk/img/marsworks-1.jpg", "https://bbgaming.co.uk/img/marsworks-2.jpg", "https://bbgaming.co.uk/img/marsworks-3.jpg", "https://bbgaming.co.uk/img/marsworks-4.jpg", "https://bbgaming.co.uk/img/marsworks-5.jpg", "https://bbgaming.co.uk/img/marsworks-8.jpg"], "genre": ["Idle game", "Tycoon", "Simulation"], "gamePlatform": "Android", "operatingSystem": "Android", "applicationCategory": "GameApplication", "playMode": "SinglePlayer", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "BB Gaming Ltd", "url": "https://bbgaming.co.uk/"}}, {"@context": "https://schema.org", "@type": "VideoObject", "name": "Marsworks: Idle Mars Tycoon official trailer", "description": "Marsworks is a 3D idle tycoon game for Android. Build a Mars colony, launch rockets, buy over 140 upgrades and terraform the red planet. Plays offline.", "thumbnailUrl": "https://i.ytimg.com/vi/qvUES-pvlbk/hqdefault.jpg", "uploadDate": "2026-12-27", "duration": "PT28S", "embedUrl": "https://www.youtube.com/embed/qvUES-pvlbk"}]</script>
+<style>
+@font-face{font-family:'Bagel Fat One';src:url(/fonts/bagel-fat-one-latin-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Figtree';font-weight:500;src:url(/fonts/figtree-latin-500-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Figtree';font-weight:700;src:url(/fonts/figtree-latin-700-normal.woff2) format('woff2');font-display:swap}
+:root{--bg:#0D2A2F;--panel:#123A40;--ink:#F7ECDA;--muted:#B9C9C4;--gold:#FFC845;--pink:#FF6FA8;--line:#ffffff1f}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.6 'Figtree',system-ui,sans-serif}
+a{color:var(--gold)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font-family:'Bagel Fat One',system-ui;font-size:26px;letter-spacing:.5px;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--gold)}
+nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-weight:700;font-size:15px}
+nav a:hover{color:var(--ink)}
+.hero{padding:64px 0 56px}
+.hero h1{font-family:'Bagel Fat One',system-ui;font-weight:400;font-size:clamp(40px,7vw,72px);line-height:1.04;margin:0 0 18px;max-width:14ch}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{color:var(--muted);font-size:19px;max-width:42ch;margin:0}
+.game{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:28px;padding:36px;margin-bottom:64px}
+.game-head{display:flex;gap:18px;align-items:center;margin-bottom:16px}
+.game-head img{width:84px;height:84px;border-radius:20px}
+.game h2{font-family:'Bagel Fat One',system-ui;font-weight:400;font-size:34px;margin:0;line-height:1.1}
+.tag{display:inline-block;white-space:nowrap;font-size:13px;font-weight:700;color:var(--bg);background:var(--gold);border-radius:99px;padding:3px 12px;margin-top:6px}
+.game p{color:var(--muted);margin:0 0 18px}
+.game ul{margin:0 0 22px;padding-left:20px;color:var(--ink)}
+.links a{margin-right:18px;font-weight:700}
+.store{display:inline-block;background:var(--gold);color:var(--bg)!important;text-decoration:none;border-radius:12px;padding:10px 18px;margin:0 8px 18px 0}
+.shots{display:flex;gap:14px;justify-content:center}
+.shots img{width:31%;max-width:170px;border-radius:18px;border:1px solid var(--line)}
+.shots img:nth-child(2){transform:translateY(-18px)}
+.shots.wide{flex-direction:column;align-items:center;gap:14px}
+.shots.wide img{width:100%;max-width:440px}
+.shots.wide img:nth-child(2){transform:translateX(22px)}
+.roblox{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center;background:linear-gradient(160deg,#1C4F7A,#123A40 70%);border:1px solid var(--line);border-radius:28px;padding:36px;margin-bottom:64px}
+.roblox h2{font-family:'Bagel Fat One',system-ui;font-weight:400;font-size:34px;margin:10px 0 12px;line-height:1.1}
+.roblox p{color:var(--muted);margin:0 0 18px}
+.roblox ul{margin:0 0 22px;padding-left:20px}
+.rb-art svg{width:100%;max-width:300px;display:block;margin:0 auto;filter:drop-shadow(0 18px 30px #0006)}
+.rb-tag{background:#9ED8FF}
+.rb-btn{background:#9ED8FF}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding-bottom:64px}
+.about h3{font-size:22px;margin:0 0 8px}
+.about p{color:var(--muted);margin:0}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:14px}
+footer p{margin:4px 0}
+@media (max-width:760px){
+ .game{grid-template-columns:1fr;padding:24px}
+ .about{grid-template-columns:1fr;gap:28px}
+ .roblox{grid-template-columns:1fr;padding:24px}
+ .rb-art svg{max-width:180px}
+ .shots.wide img:nth-child(2){transform:none}
+ nav a{margin-left:14px}
+ .tag{font-size:12px;padding:2px 10px}
+ .game h2{font-size:30px}
+ .hero{padding:36px 0 40px}
+}
+
+.mw h1{font-family:'Bagel Fat One',system-ui;font-weight:400;font-size:clamp(36px,6vw,60px);line-height:1.06;margin:0 0 14px;max-width:16ch}
+.mw h2{font-family:'Bagel Fat One',system-ui;font-weight:400;font-size:30px;line-height:1.15;margin:56px 0 12px}
+.mw p{color:var(--muted);max-width:64ch;margin:0 0 16px}
+.mw .lead{font-size:19px}
+.film{aspect-ratio:16/9;width:100%;border:0;border-radius:22px;display:block;margin:28px 0 0;background:#000}
+.row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.row img{width:100%;height:auto;border-radius:18px;display:block}
+.sites{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 28px;padding:0;margin:20px 0 0;list-style:none}
+.sites li{border-top:1px solid var(--line);padding:12px 0;color:var(--muted);font-size:15px}
+.sites b{display:block;color:var(--ink);font-size:17px}
+.mw dt{font-weight:700;margin-top:18px} .mw dd{margin:4px 0 0;color:var(--muted);max-width:64ch}
+.mw{padding-bottom:64px}
+@media (max-width:760px){.sites{grid-template-columns:1fr}.row{gap:8px}.row img{border-radius:10px}.mw h2{font-size:26px;margin-top:44px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <a class="logo" href="/">BB <span>Gaming</span></a>
+ <nav><a href="/#games">Games</a><a href="/#roblox">Roblox</a><a href="/#contact">Contact</a></nav>
+</header>
+<main class="mw">
+ <div class="game-head"><img src="/img/marsworks-icon.png" alt="Marsworks app icon" width="84" height="84"><span class="tag">Coming soon to Android</span></div>
+ <h1>Marsworks: Idle Mars Tycoon</h1>
+ <p class="lead">Start with one ice drill in the dust. Finish with rivers, forests and blue skies. Marsworks is a 3D idle tycoon game about building a colony on Mars, made by BB Gaming in the UK.</p>
+ <iframe class="film" src="https://www.youtube-nocookie.com/embed/qvUES-pvlbk" title="Marsworks trailer" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+ <h2>Build a colony that keeps working</h2>
+ <p>Each site digs, grows or makes something Earth will pay for. Rovers carry it to the spaceport, and rockets take it home. If any one of those falls behind, the whole colony slows down, and the game always shows you which one it is. You decide whether to raise a site, add rovers or make the port bigger.</p>
+ <p>Your crew keeps earning when you close the game.</p>
+ <div class="row"><img src="/img/marsworks-2.jpg" alt="A Mars colony seen from above with rovers at work" width="540" height="960" loading="lazy"><img src="/img/marsworks-3.jpg" alt="A cargo rocket lifting off from the Marsworks spaceport" width="540" height="960" loading="lazy"><img src="/img/marsworks-4.jpg" alt="The Marsworks store with equipment upgrades" width="540" height="960" loading="lazy"></div>
+
+ <h2>12 sites to unlock</h2>
+ <ul class="sites"><li><b>Ice drill</b>Bores into buried glaciers for water</li><li><b>Iron quarry</b>A bucket wheel feeds the ore smelter</li><li><b>Greenhouse</b>Crops under a pressurised dome</li><li><b>Oxygen plant</b>Splits thin air into breathable oxygen</li><li><b>Glassworks</b>Melts sand into domes and windows</li><li><b>Fuel refinery</b>Turns ice and air into methane</li><li><b>Machine works</b>Builds rovers, robots and spare parts</li><li><b>Rare earth mine</b>A deep shaft into violet crystal</li><li><b>Medical lab</b>Low gravity makes purer medicine</li><li><b>Chip foundry</b>Prints processors in clean rooms</li><li><b>Deuterium plant</b>Draws heavy hydrogen from Mars water</li><li><b>Fusion foundry</b>A star in a bottle, sold to Earth</li></ul>
+
+ <h2>Terraform the red planet</h2>
+ <p>When a colony has earned enough, you can start a new era. The planet warms a little each time: frost first, then lakes, moss, grass and forest. You keep your crew and landmarks, and you choose one permanent change to the planet.</p>
+ <p>There are five regions to settle, including a canyon rich in ore and volcano slopes that sit closer to orbit.</p>
+ <div class="row"><img src="/img/marsworks-1.jpg" alt="The same Mars colony before and after terraforming" width="540" height="960" loading="lazy"><img src="/img/marsworks-5.jpg" alt="The colony lit by floodlights at night" width="540" height="960" loading="lazy"><img src="/img/marsworks-8.jpg" alt="A terraformed Mars with grass, trees and a lake" width="540" height="960" loading="lazy"></div>
+
+ <h2>Questions</h2>
+ <dl><dt>Is Marsworks free?</dt><dd>Yes. It is free to play, with optional purchases. There are no random boxes, so you always see what you get before you buy.</dd><dt>Can I play offline?</dt><dd>Yes. The colony runs without an internet connection. You only need one for reward videos and purchases.</dd><dt>Does it earn while I am away?</dt><dd>Yes. Your crew keeps working when the game is closed, and the cargo money is waiting when you come back.</dd><dt>Are there adverts?</dt><dd>Only if you choose them. A video is always optional and always gives a reward.</dd><dt>Which phones does it run on?</dt><dd>Marsworks is made for Android phones. The graphics can be turned down in the settings on older devices.</dd></dl>
+ <p style="margin-top:32px">Contact: <a href="mailto:hello@bbgaming.co.uk?subject=Marsworks">hello@bbgaming.co.uk</a>. <a href="https://gamesbradblake.github.io/privacy/marsworks/">Privacy</a>, <a href="https://gamesbradblake.github.io/privacy/marsworks/terms.html">terms</a>.</p>
+</main>
+</div>
+<footer>
+ <div class="wrap">
+  <p>© <span id="y">2026</span> BB Gaming Ltd. Registered in England and Wales, company number 17541184.</p>
+  <p>Registered office: 5th Floor, 167-169 Great Portland Street, London, W1W 5PF, United Kingdom</p>
+ </div>
+</footer>
+</body>
+</html>
